@@ -1,7 +1,7 @@
 {
   "project": "Catálogo Bandeca Versão 2.0 Premier",
   "stage": "meta-feed-test",
-  "generated_at_utc": "2026-12-09T06:53:27.044602+00:00",
+  "generated_at_utc": "2026-12-10T01:02:38.974616+00:00",
   "source_template": "catalog_products_2026-10-08 11_28_47.xlsx",
   "official_columns": 31,
   "extension_columns": [
@@ -41,23 +41,26 @@
     "style[0]",
     "additional_image_link"
   ],
-  "expected_total_from_site": 125,
-  "inventory_urls_found": 125,
-  "feed_rows": 124,
+  "expected_total_from_site": 128,
+  "inventory_urls_found": 128,
+  "feed_rows": 126,
   "excluded_no_price_count": 1,
   "excluded_no_price_ids": [
     "70239269"
   ],
-  "excluded_technical_count": 0,
-  "excluded_technical_ids": [],
+  "excluded_technical_count": 1,
+  "excluded_technical_ids": [
+    "69026218"
+  ],
   "warnings": [
+    "69026218: campo obrigatório vazio: title; campo obrigatório vazio: image_link; campo obrigatório vazio: brand; preço vazio (veículo excluído do feed)",
     "70239269: preço vazio (veículo excluído do feed)"
   ],
   "existing_meta_ids_reused": 10,
-  "new_or_site_ids_used": 114,
-  "preparation_rows": 35,
-  "rows_with_10_photos": 89,
-  "rows_with_1_photo": 35,
+  "new_or_site_ids_used": 116,
+  "preparation_rows": 30,
+  "rows_with_10_photos": 96,
+  "rows_with_1_photo": 30,
   "errors": [],
   "success": true
 }
