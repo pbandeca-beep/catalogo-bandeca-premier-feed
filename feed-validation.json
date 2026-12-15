@@ -1,7 +1,7 @@
 {
   "project": "Catálogo Bandeca Versão 2.0 Premier",
   "stage": "meta-feed-test",
-  "generated_at_utc": "2026-12-14T17:34:40.233259+00:00",
+  "generated_at_utc": "2026-12-15T14:03:32.878829+00:00",
   "source_template": "catalog_products_2026-10-08 11_28_47.xlsx",
   "official_columns": 31,
   "extension_columns": [
@@ -41,23 +41,19 @@
     "style[0]",
     "additional_image_link"
   ],
-  "expected_total_from_site": 122,
-  "inventory_urls_found": 122,
-  "feed_rows": 121,
-  "excluded_no_price_count": 1,
-  "excluded_no_price_ids": [
-    "70239269"
-  ],
+  "expected_total_from_site": 114,
+  "inventory_urls_found": 114,
+  "feed_rows": 114,
+  "excluded_no_price_count": 0,
+  "excluded_no_price_ids": [],
   "excluded_technical_count": 0,
   "excluded_technical_ids": [],
-  "warnings": [
-    "70239269: preço vazio (veículo excluído do feed)"
-  ],
+  "warnings": [],
   "existing_meta_ids_reused": 8,
-  "new_or_site_ids_used": 113,
-  "preparation_rows": 31,
-  "rows_with_10_photos": 90,
-  "rows_with_1_photo": 31,
+  "new_or_site_ids_used": 106,
+  "preparation_rows": 28,
+  "rows_with_10_photos": 86,
+  "rows_with_1_photo": 28,
   "errors": [],
   "success": true
 }
