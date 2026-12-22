@@ -1,7 +1,7 @@
 {
   "project": "Catálogo Bandeca Versão 2.0 Premier",
   "stage": "meta-feed-test",
-  "generated_at_utc": "2026-12-22T03:27:14.668173+00:00",
+  "generated_at_utc": "2026-12-22T14:08:56.503985+00:00",
   "source_template": "catalog_products_2026-10-08 11_28_47.xlsx",
   "official_columns": 31,
   "extension_columns": [
@@ -41,19 +41,19 @@
     "style[0]",
     "additional_image_link"
   ],
-  "expected_total_from_site": 109,
-  "inventory_urls_found": 109,
-  "feed_rows": 109,
+  "expected_total_from_site": 108,
+  "inventory_urls_found": 108,
+  "feed_rows": 108,
   "excluded_no_price_count": 0,
   "excluded_no_price_ids": [],
   "excluded_technical_count": 0,
   "excluded_technical_ids": [],
   "warnings": [],
   "existing_meta_ids_reused": 6,
-  "new_or_site_ids_used": 103,
-  "preparation_rows": 20,
+  "new_or_site_ids_used": 102,
+  "preparation_rows": 19,
   "rows_with_10_photos": 89,
-  "rows_with_1_photo": 20,
+  "rows_with_1_photo": 19,
   "errors": [],
   "success": true
 }
